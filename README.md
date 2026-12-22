@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/yu-fde/yu-fde@d92c6a408dc64000c69c7946a8006810f3d1757c/assets/banner.png" alt="Yu — Applied AI Engineer. Applied AI, engineered to ship." width="100%">
+<img src="https://cdn.jsdelivr.net/gh/yudrizzle/yudrizzle@main/assets/banner.png" alt="Yu — Applied AI Engineer. Applied AI, engineered to ship." width="100%">
 
 ### Applied AI Engineer · LLM applications, agents & retrieval
 
@@ -30,9 +30,9 @@ I do not train foundation models. I focus on the systems around them: tool bound
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[citeline](https://github.com/yu-fde/citeline)** | Inspectable Markdown retrieval for RAG: heading-aware chunks, BM25 ranking, exact line citations, and bounded context packs. | Python · BM25 · RAG |
-| **[evaldesk](https://github.com/yu-fde/evaldesk)** | Deterministic regression harness for LLM features: golden cases, offline checks, Wilson interval, baseline gates, Markdown/JSON reports. | Python · Evals · CI |
-| **[mcp-workspace-bridge](https://github.com/yu-fde/mcp-workspace-bridge)** | Read-only Model Context Protocol server that gives agents scoped access to a workspace. Zero dependencies, root-confined, tested over stdio. | Node.js · MCP · Agents |
+| **[citeline](https://github.com/yudrizzle/citeline)** | Inspectable Markdown retrieval for RAG: heading-aware chunks, BM25 ranking, exact line citations, and bounded context packs. | Python · BM25 · RAG |
+| **[evaldesk](https://github.com/yudrizzle/evaldesk)** | Deterministic regression harness for LLM features: golden cases, offline checks, Wilson interval, baseline gates, Markdown/JSON reports. | Python · Evals · CI |
+| **[mcp-workspace-bridge](https://github.com/yudrizzle/mcp-workspace-bridge)** | Read-only Model Context Protocol server that gives agents scoped access to a workspace. Zero dependencies, root-confined, tested over stdio. | Node.js · MCP · Agents |
 
 Each project is intentionally small enough to audit, ships with tests, and runs without an API key. Start with the README; the architecture and trade-offs are written down, not hidden behind a demo.
 
@@ -61,7 +61,7 @@ Each project is intentionally small enough to audit, ships with tests, and runs 
 
 - Building small, tested **applied-AI building blocks** in public.
 - Exploring agent tool boundaries, grounded retrieval, and evaluation workflows that fit comfortably in CI.
-- Open to conversations and collaboration around **AI applications, agents, RAG, and forward-deployed engineering**.
+- Open to conversations and collaboration around **LLM applications, agents, RAG, and practical evaluation**.
 
 <div align="center">
 
