@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yu-fde/yu-fde/main/assets/banner.png" alt="Yu — Applied AI Engineer. Applied AI, engineered to ship." width="100%">
+<img src="https://cdn.jsdelivr.net/gh/yu-fde/yu-fde@d92c6a408dc64000c69c7946a8006810f3d1757c/assets/banner.png" alt="Yu — Applied AI Engineer. Applied AI, engineered to ship." width="100%">
 
 ### Applied AI Engineer · LLM applications, agents & retrieval
 
